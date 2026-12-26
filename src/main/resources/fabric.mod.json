@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "zim-hide",
+  "version": "1.0.0",
+  "name": "Zim Hide",
+  "description": "Meteor-аддон: модуль Zim Hide в вкладке Render — две галочки, скрыть чат (по T или / чат открывается) и скрыть сайдбар.",
+  "authors": ["ZimSoft"],
+  "license": "MIT",
+  "icon": "assets/zim-hide/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.zim.hide.ZimHideAddon"]
+  },
+  "mixins": ["zim-hide.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "meteor-client": "*"
+  }
+}
